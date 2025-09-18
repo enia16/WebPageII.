@@ -1,0 +1,29 @@
+#links a{
+    border-style: solid;
+    border-width: 10px;
+    border-radius: 5px;
+    border-color: #0d3572;
+    background-color: #0d3572;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+@media (max-width: 600px) {
+
+    .Links{
+
+        flex-direction: column;
+
+        align-content: center;
+
+        margin-top: 15%;
+
+    }
+
+}

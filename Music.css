@@ -1,0 +1,31 @@
+
+#songs{
+    border-style: solid;
+    border-width: 10px;
+    border-radius: 5px;
+    border-color: #0d3572;
+    margin-bottom: 2%;
+    background-color: #0d3572;
+    color: #ffffff;
+    width: 20%;
+}
+
+.song{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+@media (max-width: 600px) {
+
+    .Songs{
+
+        flex-direction: column;
+
+        align-content: center;
+
+        margin-top: 15%;
+
+    }
+
+}
